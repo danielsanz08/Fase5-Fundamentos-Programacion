@@ -50,9 +50,9 @@ def clasificar(total):
         return "Horario estandar"                
 
 if __name__ == "__main__":
-    datosREgistrados=registrarEmpleados()#esta variable recibe el resultado de la funcion registrarEmpleados()
-    totales=sumar_total(datosREgistrados) #esta variable recibe el resultado de la funcion sumarTotal() y que funcione en base al resultado de datosRegistrados
-    for empleado, total in zip(datosREgistrados, totales): #este bucle mezcla 2 listas con zip
+    datosRegistrados=registrarEmpleados()#esta variable recibe el resultado de la funcion registrarEmpleados()
+    totales=sumar_total(datosRegistrados) #esta variable recibe el resultado de la funcion sumarTotal() y que funcione en base al resultado de datosRegistrados
+    for empleado, total in zip(datosRegistrados, totales): #este bucle mezcla 2 listas con zip
         """ este for recorre 2 listas para imprimir el nombre y el total de horas"""
         clasificacion=clasificar(total)
         print(f'{empleado[0]}: {total}, {clasificacion}')
